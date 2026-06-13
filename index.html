@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProPrint | 3D Printing Studio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        /* Плавная прокрутка для всего сайта */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background-color: #1e1e1e;
+            border-bottom: 2px solid #ff5722;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff5722;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff5722;
+        }
+        .hero {
+            text-align: center;
+            padding: 150px 20px 100px;
+            background: linear-gradient(rgba(18, 18, 18, 0.9), rgba(18, 18, 18, 0.9)), url('https://images.unsplash.com/photo-1631541909061-71e34a622db6?q=80&w=1000&auto=format&fit=crop') no-repeat center center/cover;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 18px;
+            color: #cccccc;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+        .btn {
+            background-color: #ff5722;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #e64a19;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin: 60px 0 20px;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px 10% 60px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+            border-top: 4px solid #333;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #ff5722;
+        }
+        .card h3 {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        .card p {
+            color: #aaaaaa;
+            font-size: 14px;
+        }
+        .contact {
+            background-color: #1e1e1e;
+            padding: 60px 10%;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ProPrint 3D</div>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Custom 3D Printing & Prototyping</h1>
+        <p>Fast production of high-precision parts. Our print farms run on Klipper firmware for maximum speed and flawless layer quality.</p>
+        <button class="btn" onclick="openQuoteAlert()">Get a Quote</button>
+    </section>
+
+    <h2 id="services" class="section-title">Our Capabilities</h2>
+    <section class="features">
+        <div class="card">
+            <h3>Engineering Plastics</h3>
+            <p>We print with durable materials: ABS, PETG, Nylon, and TPU for functional and long-lasting mechanical parts.</p>
+        </div>
+        <div class="card">
+            <h3>High Precision</h3>
+            <p>Advanced bed mesh leveling and perfect extrusion tuning allow us to achieve factory-grade surface finishes.</p>
+        </div>
+        <div class="card">
+            <h3>CAD Modeling</h3>
+            <p>Don't have an STL file? Our engineers will design your part from scratch based on your blueprints or a broken sample.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Ready to start your project?</h2>
+        <p style="color: #aaa; margin-top: 10px; margin-bottom: 20px;">Send us your STL/OBJ files and we will calculate the cost within 2 hours.</p>
+        <p>Email: <strong>orders@proprint3d.example</strong></p>
+    </section>
+
+    <script>
+        function openQuoteAlert() {
+            alert("Thank you for your interest! \n\nIn a real project, this button would open a popup form to upload your 3D models (STL/OBJ) for a price estimation.");
+        }
+    </script>
+
+</body>
+</html>
